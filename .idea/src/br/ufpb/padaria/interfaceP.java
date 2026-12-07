@@ -17,4 +17,5 @@ public interface interfaceP {
 
     double calcularTotalVendas();
 
+
 }
