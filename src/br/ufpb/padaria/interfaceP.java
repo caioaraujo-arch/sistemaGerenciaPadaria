@@ -4,10 +4,10 @@ import java.util.List;
 public interface interfaceP {
     void cadastrarProduto(String nome,double preco,int quantEstoque)
             throws ProdutoJaExisteException;
-    void reabastecerEstoque(String codigoProfuto, int quantAdicionar)
-            throws ProdutoNaoENcontradoExceptions;
-    int consutaEstoque(String codigoProduto)
-            throws ProdutoNaoENcontradoExceptions;
+    void reabastecerEstoque(String codigoProduto, int quantAdicionar)
+            throws ProdutoNaoEncontradoExceptions;
+    int consultarEstoque(String codigoProduto)
+            throws ProdutoNaoEncontradoExceptions;
     Pedido registrarPedido(String nomeCliente,String codigoProduto, int quantidade)
             throws ProdutoNaoEncontradoException, EstoqueInsuficienteException;
     void marcarPedidoComoEntregue(int numeroPedido)
