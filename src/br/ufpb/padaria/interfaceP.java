@@ -1,5 +1,5 @@
 
-package br.ufpb.padaria.padria;
+package br.ufpb.padaria;
 import java.util.List;
 public interface interfaceP {
     void cadastrarProduto(String nome,double preco,int quantEstoque)
