@@ -1,6 +1,6 @@
 package br.ufpb.padaria;
 
-public class pedido {
+public class Pedido {
 
     private int numeroPedido;
     private String nomeCliente;
